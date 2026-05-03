@@ -10,4 +10,8 @@ public class AvailabilityDAO {
     public List<Availability> getAll() {
         return list;
     }
+
+    public void deleteAvailability(int empId) {
+        list.removeIf(a -> a.getEmployeeId() == empId);
+    }
 }

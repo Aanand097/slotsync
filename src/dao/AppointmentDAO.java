@@ -3,11 +3,19 @@ import java.util.*;
 public class AppointmentDAO {
     private List<String> bookedSlots = new ArrayList<>();
 
-    public void book(String slot) {
+    public void bookAppointment(String slot) {
         bookedSlots.add(slot);
     }
 
-    public List<String> getBooked() {
+    public void cancelAppointment(String slot) {
+        bookedSlots.remove(slot);
+    }
+
+    public List<String> viewAppointments() {
         return bookedSlots;
+    }
+
+    public void assignEmployee(String slot, int employeeId) {
+        System.out.println("Assigned employee " + employeeId + " to " + slot);
     }
 }
