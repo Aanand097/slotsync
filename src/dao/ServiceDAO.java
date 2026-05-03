@@ -1,8 +1,6 @@
-import java.util.ArrayList;
-import java.util.List;
+import java.util.*;
 
 public class ServiceDAO {
-
     private List<Service> services = new ArrayList<>();
 
     public void addService(Service s) {
@@ -11,9 +9,5 @@ public class ServiceDAO {
 
     public List<Service> getAllServices() {
         return services;
-    }
-
-    public void deleteService(int id) {
-        services.removeIf(s -> s.getId() == id);
     }
 }

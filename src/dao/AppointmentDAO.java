@@ -1,12 +1,13 @@
+import java.util.*;
+
 public class AppointmentDAO {
+    private List<String> bookedSlots = new ArrayList<>();
 
-    private List<String> appointments = new ArrayList<>();
-
-    public void bookAppointment(String slot) {
-        appointments.add(slot);
+    public void book(String slot) {
+        bookedSlots.add(slot);
     }
 
-    public List<String> getAppointments() {
-        return appointments;
+    public List<String> getBooked() {
+        return bookedSlots;
     }
 }
